@@ -1,176 +1,198 @@
-<!-- index.html -->
 <!DOCTYPE html>
 <html lang="th">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Pastel Portfolio</title>
+  <title>เว็บไซต์แนะนำตัวเอง</title>
 
   <!-- Google Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;700&display=swap" rel="stylesheet">
 
-  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
 
-  <!-- CSS -->
-  <link rel="stylesheet" href="style.css">
+    body{
+      font-family:'Kanit',sans-serif;
+      background:#f4f6f9;
+      color:#333;
+      line-height:1.6;
+    }
 
+    /* Header */
+    header{
+      background:linear-gradient(135deg,#fb7ad4,#b732a9);
+      color:white;
+      text-align:center;
+      padding:50px 20px;
+    }
+
+    header h1{
+      font-size:42px;
+      margin-bottom:10px;
+    }
+
+    /* Navigation */
+    nav{
+      background:#2b2d42;
+      position:sticky;
+      top:0;
+      z-index:1000;
+      padding:15px;
+    }
+
+    nav ul{
+      list-style:none;
+      display:flex;
+      justify-content:center;
+      gap:25px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#ffd60a;
+    }
+
+    /* Content */
+    .container{
+      width:90%;
+      max-width:1100px;
+      margin:40px auto;
+    }
+
+    section{
+      background:white;
+      padding:30px;
+      margin-bottom:25px;
+      border-radius:15px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    section h2{
+      color:#e95ce4;
+      margin-bottom:15px;
+    }
+
+    .profile{
+      display:flex;
+      align-items:center;
+      gap:25px;
+      flex-wrap:wrap;
+    }
+
+    .profile img{
+      width:220px;
+      border-radius:15px;
+      border:5px solid #0f0909;
+    }
+
+    .skills ul{
+      margin-left:20px;
+    }
+
+    /* Footer */
+    footer{
+      background:#2b2d42;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+
+      nav ul{
+        flex-direction:column;
+        align-items:center;
+      }
+
+      .profile{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      header h1{
+        font-size:32px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-  <!-- Navbar -->
+  <!-- Header -->
   <header>
-    <nav class="navbar">
-
-      <div class="logo">My Portfolio</div>
-
-      <ul class="nav-links">
-        <li><a href="#home">หน้าแรก</a></li>
-        <li><a href="#about">เกี่ยวกับ</a></li>
-        <li><a href="#skills">ทักษะ</a></li>
-        <li><a href="#projects">ผลงาน</a></li>
-        <li><a href="#contact">ติดต่อ</a></li>
-      </ul>
-
-    </nav>
+    <h1>เว็บไซต์แนะนำตัวเอง</h1>
+    <p>ยินดีต้อนรับสู่เว็บไซต์ส่วนตัว</p>
   </header>
 
-  <!-- Hero -->
-  <section class="hero" id="home">
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#about">เกี่ยวกับฉัน</a></li>
+      <li><a href="#skills">ทักษะ</a></li>
+      <li><a href="#contact">ติดต่อ</a></li>
+    </ul>
+  </nav>
 
-    <div class="hero-content">
+  <!-- Main Content -->
+  <div class="container">
 
-      <img src="S__2621442.jpg" alt="profile">
+    <!-- About -->
+    <section id="about">
+      <h2>เกี่ยวกับฉัน</h2>
 
-      <h1>นางสาว จารุวรรณ บุญโสม</h1>
+      <div class="profile">
+        <img src="S__2621442.jpg" alt="รูปโปรไฟล์">
 
-      <h2>Jaruwan Boonsom</h2>
-      <p>กำลังศึกษาอยู่เเผนกเทคโนโลยีสารสนเทศ</p>
-
-      <div class="hero-btns">
-        <a href="#projects" class="btn">ดูผลงาน</a>
-        <a href="#contact" class="btn btn-outline">ติดต่อ</a>
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- About -->
-  <section class="section" id="about">
-
-    <h2 class="section-title">เกี่ยวกับฉัน</h2>
-
-    <div class="about-grid">
-
-      <div class="card">
-        <h3>ประวัติส่วนตัว</h3>
-        <p>
-          ชื่อนางสาว จารุวรรณ บุญโสม ชื่อเล่น ส้มโอ 
-          เกิดวันที่ 26 เดือนธันวาคม พ.ศ 2549 
-          ที่อยู่ หมู่ที่8 บ้านเลขที่ 68 บ้านโคกน้ำเกลี้ยง ต.หนองหลวง อ.สว่างเเดนดิน จ.สกลนคร
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>ประวัติการศึกษา</h3>
-        <p>
-          ประถมศึกษา โรงเรียนหนองหลวงวิทยานุกูล
-          มัธยมศึกษาตอนต้น โรงเรียนหนองหลวงศึกษา
-          ระดับประกาศนียบัตรวิชาชีพ วิทยาลัยเทคนิคสว่างเเดนดิน
-          ปัจจุบันกำลังศึกษาอยู่ระดับประกาศนียบัตรวิชาชีพชั้นสูง วิทยาลัยเทคนิคสว่างเเดนดิน
-        </p>
-      </div>
-
-      <div class="card">
-        <h3>ประสบการณ์ทำงาน</h3>
-        <p>
-          เคยฝึกงานที่บริษัท CP ALL เป็นพนักงานเซเว่น
-        </p>
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- Skills -->
-  <section class="section" id="skills">
-
-    <h2 class="section-title">ทักษะ</h2>
-
-    <div class="skills-grid">
-
-      <div class="skill-card">
-        <h3>HTML</h3>
-        <div class="progress">
-          <div class="bar html">60%</div>
+        <div>
+          <h3>นางสาวจารุวรรณ บุญโสม</h3>
+          <p>
+            นักศึกษาสาขาเทคโนโลยีสารสนเทศ วิทยาลัยเทคนิคสว่างแดนดิน
+          </p>
         </div>
       </div>
+    </section>
 
-      <div class="skill-card">
-        <h3>CSS</h3>
-        <div class="progress">
-          <div class="bar css">50%</div>
-        </div>
-      </div>
+    <!-- Skills -->
+    <section id="skills" class="skills">
+      <h2>ทักษะความสามารถ</h2>
 
-      <div class="skill-card">
-        <h3>JavaScript</h3>
-        <div class="progress">
-          <div class="bar js">40%</div>
-        </div>
-      </div>
+      <ul>
+        <li>HTML / CSS / JavaScript</li>
+        <li>Responsive Web Design</li>
+        <li>Computer Network</li>
+        <li>MikroTik & Ubiquiti</li>
+        <li>Windows Server & Linux</li>
+      </ul>
+    </section>
 
-    </div>
-
-  </section>
-
-  <!-- Projects -->
-  <section class="section" id="projects">
-
-    <h2 class="section-title">ผลงาน</h2>
-
-    <div class="project-grid">
-
-      <div class="project-card1">
-        <img src="S__2613254.jpg" alt="">
-        <div class="project-content">
-          <h3>ฝึกงานวิชาชีพ</h3>
-          <p>บริษัท CP ALL</p>
-        </div>
-      </div>
-
-      <div class="project-card2">
-        <img src="S__2613253.jpg" alt="">
-        <div class="project-content">
-          <h3>เกียรติบัตร</h3>
-          <p></p>
-        </div>
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- Contact -->
-  <section class="section" id="contact">
-
-    <h2 class="section-title">ติดต่อ</h2>
-
-    <div class="contact-box">
+    <!-- Contact -->
+    <section id="contact">
+      <h2>ช่องทางติดต่อ</h2>
 
       <p>Email : 68319010032@swdtcmail.com</p>
       <p>Facebook : Jaruwan Boonsom</p>
-      <p>Phon : 0949091620</p>
+      <p>โทรศัพท์ : 094-909-1620</p>
+    </section>
 
-    </div>
-
-  </section>
+  </div>
 
   <!-- Footer -->
   <footer>
-    <p>© 2026 Pastel Portfolio</p>
+    <p>© 2026 เว็บไซต์แนะนำตัวเอง | พัฒนาโดย นางสาวจารุวรรณ บุญโสม</p>
   </footer>
 
 </body>
